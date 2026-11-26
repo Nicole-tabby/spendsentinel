@@ -1,0 +1,234 @@
+# NEXORA TECHNOLOGIES LTD.
+# FINANCIAL CONTROL AND EXPENSE MANAGEMENT POLICY
+
+**Document ID:** NTL-FIN-001  
+**Version:** 1.0  
+**Effective Date:** 1 April 2026  
+**Review Date:** 31 March 2027  
+**Currency:** Indian Rupees (INR)  
+**Document Type:** Internal Financial Policy  
+**Status:** Active  
+**Note:** Nexora Technologies Ltd. is a fictional company created for the SpendSentinel academic project. These policies are simulated rules, not actual legal or regulatory requirements.
+
+---
+
+## 1. PURPOSE
+
+This policy establishes financial controls for purchasing, invoice processing, supplier payments, employee expenses and financial auditing.
+
+All employees and departments must follow these rules to ensure spending is authorised, documented and appropriate.
+
+## 2. PURCHASE APPROVAL LIMITS
+
+All purchases must receive approval before an order is placed.
+
+| Purchase Amount | Required Approval |
+|---|---|
+| Up to ₹10,000 | Department Manager |
+| ₹10,001–₹50,000 | Department Manager + Finance Officer |
+| ₹50,001–₹2,00,000 | Finance Manager |
+| ₹2,00,001–₹5,00,000 | Finance Manager + Chief Financial Officer (CFO) |
+| Above ₹5,00,000 | CFO + Managing Director |
+
+Purchases must not be divided into smaller transactions to avoid approval requirements.
+
+Unapproved purchases must be flagged for review.
+
+## 3. INVOICE PROCESSING REQUIREMENTS
+
+Every supplier invoice must contain:
+
+- Supplier's registered business name.
+- Unique invoice number.
+- Invoice date.
+- Supplier contact or registration information.
+- Description of goods or services.
+- Quantity and unit price, where applicable.
+- Applicable tax details.
+- Total invoice amount.
+- Payment instructions.
+
+Invoices missing essential information must be marked as incomplete.
+
+Finance must request clarification or a corrected invoice before processing.
+
+## 4. THREE-WAY MATCHING
+
+Finance must compare three documents before approving a purchase invoice:
+
+1. Purchase Order (PO).
+2. Supplier Invoice.
+3. Goods Received Note (GRN) or documented service acceptance.
+
+The following checks apply:
+
+- Supplier identity must match across the documents.
+- The invoice must reference the correct purchase order.
+- Invoice quantities must not exceed ordered quantities without an approved amendment.
+- Delivered quantities must be supported by the GRN.
+- The invoice total must agree with the authorised order, allowing only approved adjustments.
+- Any unexplained mismatch must be flagged.
+
+A mismatch exceeding ₹500 or 1% of the purchase order value, whichever is greater, requires investigation.
+
+The system must not automatically approve an invoice when a material mismatch remains unresolved.
+
+## 5. DUPLICATE INVOICE PREVENTION
+
+An invoice must be flagged as a possible duplicate when:
+
+- The same supplier submits the same invoice number more than once.
+- The same supplier, invoice date and amount appear in an existing record.
+- An invoice has already been approved or paid.
+- The same document is uploaded repeatedly.
+
+A possible duplicate must be placed on hold until Finance verifies it.
+
+A duplicate warning alone does not prove fraud. Legitimate corrected or reissued invoices must be investigated against the original record.
+
+## 6. SUPPLIER MANAGEMENT
+
+All suppliers must be registered before payments can be made.
+
+Supplier records must include:
+
+- Registered supplier name.
+- Supplier identification or tax registration details, where applicable.
+- Verified business contact details.
+- Approved bank account information.
+- Supplier category.
+- Onboarding approval status.
+
+Changes to supplier bank account details require independent verification by an authorised Finance employee.
+
+A newly registered supplier must not receive payment until onboarding is completed.
+
+Changes to bank details shortly before a payment are considered a risk indicator and must be escalated for verification.
+
+## 7. PAYMENT TERMS
+
+The standard payment period is 30 calendar days from the date a valid invoice is received, unless a different agreement has been approved.
+
+Payments must only be scheduled after:
+
+- Invoice validation.
+- Purchase order verification.
+- Goods or services confirmation.
+- Policy compliance checks.
+- Required approval.
+
+Invoices with unresolved discrepancies must remain on hold.
+
+Early payment discounts may be accepted only when documented and approved by Finance.
+
+## 8. EMPLOYEE EXPENSE CLAIMS
+
+Employees may claim reasonable business-related expenses supported by receipts.
+
+The following limits apply:
+
+| Expense Category | Maximum Claim |
+|---|---:|
+| Local transport | ₹1,500 per day |
+| Meals during approved business travel | ₹1,000 per day |
+| Accommodation | ₹4,000 per night |
+| Office supplies | ₹5,000 per claim |
+| Internet expenses | ₹1,500 per month |
+
+Additional rules:
+
+- Personal expenses are not reimbursable.
+- Alcohol and entertainment expenses require specific written executive approval and are not automatically reimbursable.
+- Claims must be submitted within 30 days of the expense date.
+- Every claim must include a receipt or an approved exception.
+- Employees cannot approve their own expense claims.
+- Claims exceeding category limits must be escalated.
+
+## 9. ANOMALY AND RISK INDICATORS
+
+The Finance team must investigate transactions showing unusual characteristics, including:
+
+- Repeated invoice amounts.
+- Unusual increases in supplier pricing.
+- Multiple invoices just below approval thresholds.
+- Missing purchase orders.
+- Invoices from unregistered suppliers.
+- Unusual bank account changes.
+- Inconsistent invoice dates.
+- Unusually high expense claims.
+- Repeated transactions from the same supplier within a short period.
+
+These indicators are not proof of fraud. They require further investigation and documented findings.
+
+## 10. HUMAN APPROVAL REQUIREMENTS
+
+The following transactions must not be automatically approved:
+
+- Invoices with unresolved material mismatches.
+- Possible duplicate invoices.
+- Purchases exceeding approval limits without the required authorisation.
+- Transactions involving unregistered suppliers.
+- Expense claims exceeding approved limits.
+- Transactions with high-risk indicators requiring manual verification.
+
+The AI auditing system may analyse documents, retrieve policies and recommend an action.
+
+Only an authorised human reviewer may approve or reject a flagged transaction.
+
+Every decision must record:
+
+- Reviewer identity.
+- Decision.
+- Date and time.
+- Reason for the decision.
+- Supporting evidence.
+
+## 11. AUDIT RECORDS AND DOCUMENT RETENTION
+
+Finance must maintain records of:
+
+- Original invoices.
+- Purchase orders.
+- Goods received notes.
+- Supplier records.
+- Expense claims.
+- Approval decisions.
+- Audit findings.
+- Corrected or reissued invoices.
+
+For this simulated project, records should be retained for at least seven years as a configurable company policy rule.
+
+Audit records must not be silently overwritten. Corrections must preserve the original record and the history of changes.
+
+## 12. EXCEPTIONS AND ESCALATION
+
+Exceptions must be documented and approved by the appropriate authority.
+
+Transactions must be escalated to the Finance Manager when:
+
+- Supporting documents are missing.
+- A discrepancy cannot be resolved.
+- A supplier's identity cannot be verified.
+- A potential duplicate is detected.
+- An expense exceeds its approved limit.
+
+Suspected fraud, unauthorised bank account changes or deliberate attempts to bypass approval limits must be escalated to the CFO.
+
+## 13. SPENDSENTINEL SYSTEM INSTRUCTIONS
+
+SpendSentinel must apply this policy when analysing invoices and expense claims.
+
+The system must:
+
+1. Extract relevant transaction information.
+2. Retrieve applicable policy sections.
+3. Compare transaction data with supporting documents.
+4. Identify discrepancies and risk indicators.
+5. Explain every finding with supporting evidence.
+6. Recommend approval, rejection or further investigation.
+7. Pause for human approval whenever required.
+8. Preserve investigation history and approval records.
+
+SpendSentinel must never invent missing information, assume that a document exists, or treat a risk indicator as confirmed fraud.
+
+**END OF POLICY DOCUMENT**
